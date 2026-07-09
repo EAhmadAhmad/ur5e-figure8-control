@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Robot execution results
+real_current_center_figure8_results/
+real_pid_prm_figure8_results/
+*_results/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets / local settings
+.env
+config.local.*
